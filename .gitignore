@@ -1,0 +1,11 @@
+nids_env/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+.vscode/
+*.log
+
+# Large datasets and generated files
+data/
+models/
